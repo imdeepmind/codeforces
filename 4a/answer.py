@@ -1,5 +1,6 @@
 import sys
 
+
 def solution():
     input = int(sys.stdin.read().strip())
 
@@ -7,6 +8,7 @@ def solution():
         print("YES")
     else:
         print("NO")
+
 
 if __name__ == "__main__":
     solution()
